@@ -25,13 +25,13 @@ const rizky = {
   role: "Full-Stack Developer & Systems Architect",
   focus: ["Zero-Trust Infrastructure", "Enterprise SaaS", "WhatsApp APIs", "Real-Time Systems", "Self-Hosted Solutions"],
   flagship: "MultiWA — Self-Hosted WhatsApp Business API Gateway",
-  latest: "JalaDesk — Unified Remote Desktop (RDP/VNC), SSH/SFTP & 46 SRE/Security Studios",
+  latest: "JalaDesk — Open-Source (AGPL-3.0) Zero-Knowledge Remote Desktop, SSH/SFTP, Web PWA & Docker Gateway",
   funFact: "I self-host everything I can!",
 };
 ```
 
 ### What I'm working on
-- 🛡️ **[JalaDesk](https://github.com/ribato22/jaladesk)** — Unified Multi-Protocol Remote Desktop (Native C++ FreeRDP 3.x / VNC), Interactive SSH & Dual-Pane SFTP, Zero-Trust AES-256-GCM Credential Vault, 46 Built-in SRE/Security Studios & Flutter Mobile Companion (`iOS`, `iPadOS`, `Android`)
+- 🛡️ **[JalaDesk](https://github.com/ribato22/jaladesk)** — Open-Source (`AGPL-3.0`) Zero-Knowledge Remote Workspace: Native C++ FreeRDP 3.x / VNC, Interactive SSH & Dual-Pane SFTP, AES-256-GCM Vault & 2FA, Android Foldable Flex Mode, Zero-Install [Web PWA Demo](https://ribato22.github.io/jaladesk/app/?demo=1) & Self-Hosted Multi-Arch Docker Gateway (`JSR1`)
 - 🚦 **[vibecheck](https://github.com/ribato22/vibecheck)** — Pre-launch security audit for AI-built apps: Launch Score, GO / NO-GO verdict & copy-paste fix prompts (Claude Code plugin & Agent Skills)
 - 💬 **[MultiWA](https://github.com/ribato22/MultiWA)** — Self-Hosted WhatsApp Business API Gateway with Multi-Engine Architecture
 - 📅 **[NexCal](https://github.com/ribato22/nexcal)** — B2B SaaS Booking System with Multi-Provider RBAC & 3-Layer Anti Double-Booking
@@ -50,14 +50,14 @@ const rizky = {
 
 <div align="center">
 
-### [🛡️ JalaDesk — Unified Remote Desktop, SSH/SFTP & Zero-Trust SRE Suite](https://github.com/ribato22/jaladesk)
-> **Native FreeRDP 3.x + VNC** | **SSH & Dual-Pane SFTP** | **46 SRE & Security Studios** | **macOS, Windows, iOS & Android** | **Apache-2.0 Open-Core**
+### [🛡️ JalaDesk — Open-Source Zero-Knowledge Remote Desktop, SSH/SFTP & Gateway](https://github.com/ribato22/jaladesk)
+> **Native FreeRDP 3.x + VNC** | **SSH & SFTP** | **Zero-Knowledge Web PWA** | **Self-Hosted Docker Gateway** | **GNU AGPL-3.0 Open Source**
 >
-> A unified multi-protocol remote desktop, infrastructure management, and zero-trust operations platform. Built with a custom **C++17 FreeRDP 3.x / OpenSSL 3.x** bridge (NLA/CredSSP, dynamic display resize, high-precision scroll & directional clipboard), interactive **SSH/Bastion/SFTP Commander**, **AES-256-GCM** encrypted document vault with **RFC 6238 TOTP 2FA**, **46 built-in Network, Security, Virtualization & SRE Studios**, and a **Flutter Mobile Companion** for iOS, iPadOS & Android with precision touch trackpad and QR vault pairing.
+> 100% open-source (`AGPL-3.0`), zero-knowledge remote workspace across 4 synced surfaces: **Desktop Studio** (macOS & Windows with native C++17 FreeRDP 3.x, VNC, SSH/SFTP, 46 SRE/Security Studios & 1-click Web Bridge), **Android & Foldable Flex Mode** (adaptive tabletop trackpad & iOS/iPadOS), **Zero-Knowledge Web PWA** (client-side `AES-256-GCM`, `⌘K`, `~/.ssh/config` import, live VT100 SSH TUI), and a stateless multi-arch **Docker Web Gateway (`JSR1`)** ready for Caddy Auto-HTTPS, Cloudflare Tunnel, Fly.io, or Railway.
 
-[![Desktop](https://img.shields.io/badge/Desktop-macOS_%26_Windows-2F6F9C?style=for-the-badge&labelColor=0E141A&logo=electron&logoColor=5AA2D4)](https://github.com/ribato22/jaladesk)
-[![Mobile](https://img.shields.io/badge/Mobile-iOS_%26_Android-EDBA6E?style=for-the-badge&labelColor=0E141A&logo=flutter&logoColor=EDBA6E)](https://github.com/ribato22/jaladesk/tree/main/mobile)
-[![Studios](https://img.shields.io/badge/Built--in_Studios-46_SRE_%26_SecOps-80D3A3?style=for-the-badge&labelColor=0E141A)](https://github.com/ribato22/jaladesk)
+[![Live Demo](https://img.shields.io/badge/Web_PWA-Try_Live_Demo-EDBA6E?style=for-the-badge&labelColor=0E141A)](https://ribato22.github.io/jaladesk/app/?demo=1)
+[![License](https://img.shields.io/badge/License-GNU_AGPL--3.0-5AA2D4?style=for-the-badge&labelColor=0E141A)](https://github.com/ribato22/jaladesk/blob/main/LICENSE)
+[![Gateway](https://img.shields.io/badge/Docker-JSR1_Gateway-80D3A3?style=for-the-badge&labelColor=0E141A&logo=docker&logoColor=80D3A3)](https://github.com/ribato22/jaladesk/blob/main/docs/GATEWAY.md)
 [![Stars](https://img.shields.io/github/stars/ribato22/jaladesk?style=for-the-badge&logo=github)](https://github.com/ribato22/jaladesk/stargazers)
 
 <br/>
